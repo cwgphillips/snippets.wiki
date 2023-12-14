@@ -5,6 +5,13 @@
 1. [Access RPI files in finder](https://github.com/cwgphillips/snippets/wiki/Access-RPi-files-in-Finder)
 
 
+# [Code Snippets](https://github.com/cwgphillips/snippets/wiki/Code-Snippets)
+
+1. [Button press duration](https://github.com/cwgphillips/snippets/wiki/Code-Snippets#gpiozero-button-press-duration)
+
+
+# Python Style
+
 
 # [Miscellaneous](https://github.com/cwgphillips/snippets/wiki/Miscellaneous)
 
