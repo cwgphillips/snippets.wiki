@@ -1,0 +1,4 @@
+In terminal:
+```
+arp -a
+```
