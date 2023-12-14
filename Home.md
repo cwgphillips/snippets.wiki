@@ -10,7 +10,7 @@
 1. [Button press duration](https://github.com/cwgphillips/snippets/wiki/Code-Snippets#gpiozero-button-press-duration)
 
 
-# Python Style
+# [Python Style](https://github.com/cwgphillips/snippets/wiki/Python-Style-Guide)
 
 
 # [Miscellaneous](https://github.com/cwgphillips/snippets/wiki/Miscellaneous)
