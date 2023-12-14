@@ -5,6 +5,7 @@
 >
 >I've found using the VS Code ssh connection to be temperamental as well as using large amount of memory on the RPi Zero.
 >
+>HOWEVER, you can't then use VS Code to debug as it doesn't have access to `/usr` directory where the python application is located.
 
 ## Install netatalk
 On the Raspberry Pi terminal:
