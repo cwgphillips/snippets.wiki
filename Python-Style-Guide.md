@@ -1,6 +1,7 @@
-### [Home](https://github.com/cwgphillips/snippets/wiki/Home)
+### [ [Home](https://github.com/cwgphillips/snippets/wiki/Home) ]
 
-See official [PEP 8 – Style Guide for Python Code](https://peps.python.org/pep-0008/) for more detailed info.
+>[!Tip]
+>See official [PEP 8 – Style Guide for Python Code](https://peps.python.org/pep-0008/) for more detailed info.
 
 # Naming Conventions
 
