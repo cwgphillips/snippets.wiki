@@ -1,3 +1,5 @@
+### [ [Home](https://github.com/cwgphillips/snippets/wiki/Home) ]
+
 # gpiozero button press duration
 
 ```
