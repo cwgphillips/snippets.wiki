@@ -1,3 +1,5 @@
+### [ [Home](https://github.com/cwgphillips/snippets/wiki/Home) ]
+
 ## Generate Key
 
 On the computer you want to access the RPi from, in terminal: 
