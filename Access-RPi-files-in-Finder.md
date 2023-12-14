@@ -1,3 +1,5 @@
+### [ [Home](https://github.com/cwgphillips/snippets/wiki/Home) ]
+
 >[!Tip] 
 > Netatalk is a great way to see the folder structure and content of the RPi in Finder. 
 > 
