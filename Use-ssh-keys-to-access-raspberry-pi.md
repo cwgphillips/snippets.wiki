@@ -7,9 +7,17 @@ ssh-keygen
 
 
 >[!Note]
->If you call your key something other than the default, you may need to add this to your _ssh agent_ running on you main computer. If so, run:
+>If you call your key something other than the default, you may need to add this to your _ssh agent_ running on you main computer. Equally your ssh agent may not be running and you may need to start it. So, to start the ssh agaent:
+>```
+>eval "$(ssh-agent -s)"
+>```
+>Add the custom named key:
 >```
 >ssh-add ~/path/to/your/custom/named/key
+>```
+>To see a list of added keys
+>```
+>ssh-add -l
 >```
 
 
