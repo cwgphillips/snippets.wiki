@@ -2,7 +2,7 @@
 
 1. [Use ssh key to access RPi without password](https://github.com/cwgphillips/snippets/wiki/Use-ssh-keys-to-access-raspberry-pi)
 
-1. [Access RPI files in finder](https://github.com/cwgphillips/snippets/wiki/Access-RPi-files-in-Finder)
+1. [Access RPI files in Finder](https://github.com/cwgphillips/snippets/wiki/Access-RPi-files-in-Finder)
 
 
 # [Code Snippets](https://github.com/cwgphillips/snippets/wiki/Code-Snippets)
