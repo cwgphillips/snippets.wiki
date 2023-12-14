@@ -20,7 +20,7 @@ def released(btn):
     global button_end_time, button_press_duration
     button_end_time = time.time()
     duration = button_end_time - button_start_time
-    button_press_duration[str(btn.pin)] = duration
+    button_press_duration = duration
     print(f"button {btn.pin} was released and press for {duration}")
 
 b5 = Button(5)
